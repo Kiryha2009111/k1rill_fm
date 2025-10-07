@@ -1,0 +1,32 @@
+{
+  "tracks": [
+    {
+      "title": "Общажный SWAG ",
+      "filename": "pidoarsi2.mp3",
+      "duration": 126
+    },
+    {
+      "title": "Кирилл пьёт",
+      "filename": "кирилл пьёт.mp3",
+      "duration": 102
+    }
+  ],
+  "greetings": {
+    "morning": {
+      "filename": "утро.mp3",
+      "duration": 22
+    },
+    "day": {
+      "filename": "день.mp3",
+      "duration": 21
+    },
+    "evening": {
+      "filename": "вечер.mp3",
+      "duration": 27
+    },
+    "night": {
+      "filename": "ночь.mp3",
+      "duration": 20
+    }
+  }
+}
